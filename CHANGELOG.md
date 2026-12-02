@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.3.0](https://github.com/mcgoughprogress/gomu/commits/v0.3.0) - 2026-12-02
+
+- fix: contain mutation subprocesses (port of sivchari/gomu#93) by @mcgoughprogress in https://github.com/mcgoughprogress/gomu/pull/4
+
 ## [v0.3.0](https://github.com/sivchari/gomu/compare/v0.2.1...v0.3.0) - 2026-10-17
 
 - feat: add invert negatives mutation operator by @sivchari in https://github.com/sivchari/gomu/pull/78
